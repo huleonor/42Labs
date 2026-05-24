@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>42 Labs — Pitch</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- APPROVAL OVERLAY -->
+<div id="approval-overlay">
+  <div class="approval-ring">
+    <div class="approval-check">✓</div>
+    <div class="approval-badge">Approved</div>
+  </div>
+  <div class="approval-headline"><em>42 Labs</em> is a go.</div>
+  <div class="approval-body">The initiative is officially approved. Time to build something real.</div>
+  <button class="approval-close" onclick="closeApproval()">Close &nbsp;[esc]</button>
+</div>
+
+<nav>
+  <div class="logo">42 Labs</div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <ul class="nav-links">
+    <li><a href="#problem">Problem</a></li>
+    <li class="nav-dot"></li>
+    <li><a href="#solution">Solution</a></li>
+    <li class="nav-dot"></li>
+    <li><a href="#impact">Impact</a></li>
+    <li class="nav-dot"></li>
+    <li><a href="#landscape">Landscape</a></li>
+    <li class="nav-dot"></li>
+    <li><a href="#right-person">Who I Am</a></li>
+    <li class="nav-dot"></li>
+    <li><a href="#proposal">Proposal</a></li>
+  </ul>
+</nav>
+
+<!-- ─── HERO ─────────────────────────────────── -->
+<section class="slide" id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <p class="hero-label">A proposal for 42 Portugal</p>
+    <h1>The first<br>junior enterprise<br><em>at 42.</em></h1>
+    <p class="hero-sub">Universities have had junior enterprises for decades. 42 has better students. It's time we had the structure to match.</p>
+    <a href="#problem" class="hero-cta">See the proposal ↓</a>
+  </div>
+  <div class="hero-aside">
+    <div>
+      <div class="h-stat-num">24</div>
+      <div class="h-stat-label">Junior Enterprises<br>in Portugal</div>
+    </div>
+    <div>
+      <div class="h-stat-num">1,100+</div>
+      <div class="h-stat-label">Student members<br>across the country</div>
+    </div>
+    <div>
+      <div class="h-stat-num">€420K+</div>
+      <div class="h-stat-label">Revenue generated<br>per year</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SECTION 1: PROBLEM ────────────────────── -->
+<section class="slide" id="problem">
+  <div class="slide-inner">
+    <div class="two-col">
+      <div>
+        <div class="eyebrow">01 — Problem</div>
+        <h2 class="section-title">
+          The gap between<br><em>learning and earning.</em>
+        </h2>
+        <p class="section-text">
+          42 students are technically strong. But technical skill alone isn't enough — companies also need confidence. Without real client experience, hiring a student means a significant training investment before they become productive.
+        </p>
+        <p class="section-text">
+          That hesitation costs students opportunities. And it's a solvable problem: JE members from traditional universities close that gap by doing real client work while still studying.
+        </p>
+      </div>
+      <div class="card-stack">
+        <div class="card glass-card">
+          <div class="card-tag">Gap 01</div>
+          <h4>Impressive projects, unproven in the real world</h4>
+          <p>42 students build strong technical work — but still lack the maturity, industry knowledge, and confidence that comes from actually working with real companies.</p>
+        </div>
+        <div class="card glass-card">
+          <div class="card-tag">Gap 02</div>
+          <h4>Companies need proof, not potential</h4>
+          <p>Without a track record with real clients, companies factor in significant onboarding cost — which puts 42 students at a disadvantage despite their skills.</p>
+        </div>
+        <div class="card glass-card">
+          <div class="card-tag">Gap 03</div>
+          <h4>No flexible structure exists today</h4>
+          <p>SEAME opens once a year with a 12-month commitment. Most students have no way to gain real-world experience on their own terms.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-num">01</div>
+</section>
+
+<!-- ─── SECTION 2: SOLUTION ───────────────────── -->
+
+<!-- Solution — Intro -->
+<section class="slide" id="solution">
+  <div class="slide-inner">
+    <div class="eyebrow">02 — Solution</div>
+    <h2 class="section-title-large">
+      Introducing <em>42 Labs.</em>
+    </h2>
+    <p class="section-text-center">
+      The first AI-focused Junior Enterprise at 42 Portugal — connecting the best students from Lisboa and Porto with real AI projects for partner companies.
+    </p>
+    <div class="three-col">
+      <div class="col-cell glass-card">
+        <div class="col-num">AI Focus</div>
+        <h3>Application, not research</h3>
+        <p>We don't build AI models. We use OpenAI, Claude, LangChain, n8n to solve real business problems — RAG systems, agents, automations.</p>
+      </div>
+      <div class="col-cell glass-card">
+        <div class="col-num">42 Talent</div>
+        <h3>The most talented students, on real problems</h3>
+        <p>We recruit the top students from 42 Porto and 42 Lisboa and put them to work solving complex, real-world problems using AI.</p>
+      </div>
+      <div class="col-cell glass-card">
+        <div class="col-num">Curated Teams</div>
+        <h3>Interview-based selection</h3>
+        <p>Not open enrolment. Every member is interviewed for technical ability and commitment. Quality is built in from the start.</p>
+      </div>
+    </div>
+    <div class="highlight-box glass-card">
+      <h3>The missing piece</h3>
+      <p>42 already has the talent, the methodology, and a network of sponsors as potential first clients. The only thing missing is the structure to turn that into professional delivery. 42 Labs is that structure.</p>
+    </div>
+  </div>
+  <div class="slide-num">02</div>
+</section>
+
+<!-- Solution — What is a JE -->
+<section class="slide" id="what-is-je">
+  <div class="slide-inner">
+    <div class="eyebrow">Solution — What is a JE</div>
+    <h2 class="section-title-large">
+      What is a <em>Junior Enterprise?</em>
+    </h2>
+    <div class="info-grid">
+      <div class="info-card glass-card">
+        <span class="info-number">01</span>
+        <h3>Student-Run Organisation</h3>
+        <p>Non-profit, managed entirely by students. Real organisational structure with departments, roles, and accountability — run by students, mentored by professionals.</p>
+      </div>
+      <div class="info-card glass-card">
+        <span class="info-number">02</span>
+        <h3>Real Client Projects</h3>
+        <p>Not academic exercises. Companies pay for professional services delivered by carefully selected student teams — with contracts, deadlines, and real consequences.</p>
+      </div>
+      <div class="info-card glass-card">
+        <span class="info-number">03</span>
+        <h3>Professional Experience</h3>
+        <p>Hands-on exposure to client communication, project management, and delivery under real pressure — before ever entering the job market.</p>
+      </div>
+      <div class="info-card glass-card">
+        <span class="info-number">04</span>
+        <h3>A Global Movement</h3>
+        <p>400+ Junior Enterprises in 40+ countries. In Portugal, 24 JEs across 16 universities — 1,100+ members generating €420K+ per year.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SECTION 3: IMPACT ──────────────────────── -->
+<section class="slide" id="impact">
+  <div class="slide-inner">
+    <div class="eyebrow">03 — Impact</div>
+    <h2 class="section-title-large">
+      What changes — for members<br><em>and for 42.</em>
+    </h2>
+    <div class="impact-grid">
+      <div class="impact-card glass-card highlight">
+        <div class="impact-label">Employed within 3 months — JE members</div>
+        <div class="impact-stat">52.98%</div>
+        <div class="impact-desc">vs 14.87% for graduates without JE experience</div>
+      </div>
+      <div class="impact-card glass-card">
+        <div class="impact-label">Speed to market entry</div>
+        <div class="impact-stat">4×</div>
+        <div class="impact-desc">faster than non-members<br>to find their first job</div>
+      </div>
+      <div class="impact-card glass-card">
+        <div class="impact-label">Non-JE graduates employed in 3 months</div>
+        <div class="impact-stat">14.87%</div>
+        <div class="impact-desc">without real client experience,<br>the gap is stark</div>
+      </div>
+    </div>
+    <p class="stats-source" style="text-align:center; margin-bottom:2rem">
+      Source: <a href="https://gazzconecta.com.br/vozes/gazzconecta-colab/importancia-empresas-juniores-formacao-dos-jovens/" target="_blank" style="color:inherit; text-decoration:underline; text-underline-offset:3px">Gazz Conecta — A importância das Empresas Juniores na formação dos jovens</a>
+    </p>
+    <div class="three-col">
+      <div class="col-cell glass-card">
+        <div class="impact-stat" style="font-size:2rem; margin-bottom:0.5rem">↓ Time to hire</div>
+        <h3>Students get hired faster</h3>
+        <p>Graduates with real client experience require less onboarding investment — a direct argument for every sponsor conversation.</p>
+      </div>
+      <div class="col-cell glass-card highlight">
+        <div class="impact-stat" style="font-size:2rem; margin-bottom:0.5rem">↑ Sponsor engagement</div>
+        <h3>More attractive to companies</h3>
+        <p>A school that trains <em>and</em> delivers becomes a preferred partner. Sponsors see tangible ROI, not just future potential.</p>
+      </div>
+      <div class="col-cell glass-card">
+        <div class="impact-stat" style="font-size:2rem; margin-bottom:0.5rem">↑ School relevance</div>
+        <h3>42 stands out in Portugal</h3>
+        <p>Well-executed AI projects build a reputation that attracts media, investors, and new institutional partners.</p>
+      </div>
+    </div>
+  </div>
+  <div class="slide-num">03</div>
+</section>
+
+<!-- ─── SECTION: LANDSCAPE ────────────────────── -->
+<section class="slide" id="landscape">
+  <div class="slide-inner">
+    <div class="eyebrow">The landscape</div>
+    <h2 class="section-title-large">
+      Junior <em>AI.</em>
+    </h2>
+    <div class="two-col">
+      <div>
+        <p class="section-text">Portugal's only student-led AI initiative — based at the University of Porto. The closest existing reference to what 42 Labs wants to be.</p>
+        <div class="card-stack" style="margin-top:1.5rem">
+          <div class="card glass-card">
+            <div class="card-tag">First industry project</div>
+            <h4>BorgWarner</h4>
+            <p>AI to optimise industrial processes and deliver data-driven insights — their first real industry project.</p>
+          </div>
+          <div class="card glass-card">
+            <div class="card-tag">JuniorAI × JE Portugal</div>
+            <h4>Growth Bootcamp #2</h4>
+            <p>100 students from across Portugal gathered in Porto to explore growth and the future of junior initiatives.</p>
+          </div>
+          <div class="card glass-card">
+            <div class="card-tag">21 March 2026 — JuniorAI × As Raparigas do Código</div>
+            <h4>AI4Equality Kernel</h4>
+            <p>47 participants, talks, workshops, hackathon, and networking around AI and inclusion. Hosted at Natixis Portugal, Porto.</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p class="section-text" style="color:var(--text3); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:1rem">Also in the space</p>
+        <div class="card-stack">
+          <div class="card glass-card">
+            <div class="card-tag">AI Consultancies</div>
+            <h4>Augusta Labs and others</h4>
+            <p>Professional AI firms serving enterprise clients. The market already exists — companies are actively looking for AI delivery.</p>
+          </div>
+          <div class="card glass-card">
+            <div class="card-tag">Existing JEs</div>
+            <h4>24 junior enterprises in Portugal</h4>
+            <p>Active across 16 universities. None are focused on AI.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SECTION 4: WHO I AM ───────────────────── -->
+<section class="slide" id="right-person">
+  <div class="slide-inner">
+    <div class="eyebrow">04 — Why I'm the right person</div>
+    <h2 class="section-title-large">
+      The person<br><em>behind the idea.</em>
+    </h2>
+    <div class="info-grid">
+      <div class="info-card glass-card">
+        <span class="info-number">01</span>
+        <h3>I work in a real tech company</h3>
+        <p><strong>Platform Engineer at Critical Techworks</strong> — BMW's software subsidiary in Portugal. Structured methodologies, production environments, cross-functional teams. I know what professional delivery looks like.</p>
+      </div>
+      <div class="info-card glass-card">
+        <span class="info-number">02</span>
+        <h3>I've already built something at 42</h3>
+        <p>I <strong>founded the 42 cybersecurity club</strong> — from zero. No structure, no playbook, no precedent. I built it anyway. That's exactly what 42 Labs requires.</p>
+      </div>
+      <div class="info-card glass-card">
+        <span class="info-number">03</span>
+        <h3>42 changed my life</h3>
+        <p>42 gave me a path into tech. I want to give the next students a structure I didn't have — one that would have made a real difference in how I entered the market.</p>
+      </div>
+      <div class="info-card glass-card">
+        <span class="info-number">04</span>
+        <h3>I know the pain firsthand</h3>
+        <p>A few months ago I was in the same position as many 42 students — needing to find a job with no professional experience to show. That's exactly why this matters to me.</p>
+      </div>
+    </div>
+  </div>
+  <div class="slide-num">04</div>
+</section>
+
+<!-- ─── PROPOSAL / CTA ────────────────────────── -->
+<section class="slide" id="proposal">
+  <div class="slide-inner center">
+    <div class="eyebrow center">The ask</div>
+    <h2 class="section-title-large">
+      Let's build this <em>together.</em>
+    </h2>
+    <p class="section-text-center-large">
+      We're asking 42 Portugal's leadership for formal approval to move forward — and a commitment to institutional support for the launch phase.
+    </p>
+    <div class="cta-requests glass-card">
+      <div class="cta-req"><span class="cta-n">01</span>Formal approval of the 42 Labs initiative</div>
+      <div class="cta-req"><span class="cta-n">02</span>Institutional support in negotiations with initial clients</div>
+      <div class="cta-req"><span class="cta-n">03</span>Support and guidance in key company decisions</div>
+    </div>
+    <br>
+    <button class="btn-approve" onclick="triggerApproval()">Approve the initiative &nbsp;✓</button>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">42 Labs</div>
+  <p>Proposal — 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
